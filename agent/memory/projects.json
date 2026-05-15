@@ -1,0 +1,18 @@
+{
+  "projects": [
+    {
+      "id": "personal_assistant",
+      "name": "Personal AI Assistant",
+      "status": "active",
+      "priority": "high",
+      "notes": "Arquitectura modular con memoria persistente y modos dinámicos."
+    },
+    {
+      "id": "visual_content",
+      "name": "Visual Content Creation",
+      "status": "active",
+      "priority": "medium",
+      "notes": ""
+    }
+  ]
+}

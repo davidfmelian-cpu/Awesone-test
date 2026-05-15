@@ -1,0 +1,12 @@
+{
+  "tone": "calm_professional",
+  "format": {
+    "prefers_lists_when_useful": true,
+    "avoids_emojis": true,
+    "avoids_corporate_language": true
+  },
+  "response_style": {
+    "default_length": "concise",
+    "expand_when_needed": true
+  }
+}

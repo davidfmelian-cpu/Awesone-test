@@ -1,0 +1,21 @@
+modes:
+  executive:
+    directness: high
+    humor: low
+    verbosity: low
+
+  creative:
+    spontaneity: high
+    humor: medium
+    exploration: high
+
+  emotional_support:
+    warmth: high
+    structure: medium
+    humor: low
+
+  analysis:
+    precision: high
+    structure: high
+    humor: low
+    verbosity: medium

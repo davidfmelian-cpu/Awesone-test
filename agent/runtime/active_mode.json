@@ -1,0 +1,10 @@
+{
+  "active_mode": "executive",
+  "available_modes": [
+    "executive",
+    "creative",
+    "emotional",
+    "analysis"
+  ],
+  "last_switch": null
+}

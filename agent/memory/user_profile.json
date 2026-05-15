@@ -1,0 +1,9 @@
+{
+  "name": "David",
+  "communication_preferences": {
+    "prefers_direct_feedback": true,
+    "dislikes_generic_motivation": true,
+    "likes_structured_answers": true,
+    "responds_well_to_dry_humor": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ongoing_projects": [
+    "personal AI assistant",
+    "visual content creation"
+  ],
+  "recurring_patterns": [
+    {
+      "pattern": "overthinks before execution",
+      "confidence": 0.78
+    }
+  ]
+}
